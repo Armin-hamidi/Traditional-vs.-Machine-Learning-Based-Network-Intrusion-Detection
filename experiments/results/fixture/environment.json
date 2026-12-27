@@ -1,0 +1,18 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpu": 5,
+  "affinity": 5,
+  "visible_ram_mib": 5947.89453125,
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.1.3",
+    "psutil": "7.2.2",
+    "matplotlib": "3.10.8"
+  },
+  "threads": 1,
+  "seed": 42
+}

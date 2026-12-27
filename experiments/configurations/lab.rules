@@ -1,0 +1,2 @@
+# Harmless fixture-only signature; not a real-world attack rule.
+alert udp any any -> any 9000 (msg:"LAB review marker"; content:"LAB_REVIEW"; sid:1000001; rev:1;)

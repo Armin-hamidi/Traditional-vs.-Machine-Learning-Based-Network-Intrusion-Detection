@@ -1,0 +1,9 @@
+{
+  "fixture_sha256": "a5e903b6c4cb9362a46fd7f0d9c66fee9641c744042cca21464e7d06c91626a6",
+  "pcap_sha256": "d6213433b539078d11820576dca8ab13a653323d3e9e59479665167fa839ae32",
+  "rows_generated": 9000,
+  "rows_used": 8989,
+  "duplicate_feature_vectors_removed": 11,
+  "duplicate_payloads": 0,
+  "missing_features": 0
+}

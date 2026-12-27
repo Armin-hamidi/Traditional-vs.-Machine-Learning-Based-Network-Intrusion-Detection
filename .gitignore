@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+datasets/raw/
+experiments/results/local_fixture/
+experiments/results/suricata_local/
+experiments/results/unsw*/
+figures/local_fixture/
+figures/unsw*/

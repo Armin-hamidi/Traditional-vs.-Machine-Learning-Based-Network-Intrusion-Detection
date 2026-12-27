@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "groups": 60,
+  "records_per_group": 150,
+  "split_groups": [
+    36,
+    12,
+    12
+  ],
+  "holdout": "novel",
+  "repeats": 3,
+  "threads": 1,
+  "score_batches": 10,
+  "single_event_samples": 100,
+  "supervised_threshold": 0.5,
+  "isolation_benign_quantile": 0.95,
+  "model_parameters": {
+    "Logistic regression": {
+      "max_iter": 500,
+      "class_weight": "balanced"
+    },
+    "Decision tree": {
+      "max_depth": 8,
+      "min_samples_leaf": 15,
+      "class_weight": "balanced"
+    },
+    "Random forest": {
+      "n_estimators": 80,
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "class_weight": "balanced"
+    },
+    "XGBoost": {
+      "n_estimators": 80,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "tree_method": "hist"
+    },
+    "Isolation forest": {
+      "n_estimators": 80,
+      "contamination": "auto"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+[
+  [
+    "liu2019",
+    "H. Liu and B. Lang",
+    "Machine Learning and Deep Learning Methods for Intrusion Detection Systems: A Survey",
+    "2019",
+    "Applied Sciences, 9(20), 4396",
+    "https://doi.org/10.3390/app9204396",
+    "Peer-reviewed survey",
+    "Taxonomy and research challenges; the supplied source is relevant background, not direct comparative evidence."
+  ],
+  [
+    "nist2007",
+    "K. Scarfone and P. Mell",
+    "Guide to Intrusion Detection and Prevention Systems (IDPS)",
+    "2007",
+    "NIST SP 800-94",
+    "https://doi.org/10.6028/NIST.SP.800-94",
+    "Official technical guidance",
+    "Distinguishes signature and anomaly approaches and operational evaluation."
+  ],
+  [
+    "roesch1999",
+    "M. Roesch",
+    "Snort - Lightweight Intrusion Detection for Networks",
+    "1999",
+    "USENIX LISA",
+    "https://www.usenix.org/legacy/publications/library/proceedings/lisa99/full_papers/roesch/roesch_html/index.html",
+    "Conference paper",
+    "Historical rules-based inspection architecture."
+  ],
+  [
+    "sommer2010",
+    "R. Sommer and V. Paxson",
+    "Outside the Closed World: On Using Machine Learning for Network Intrusion Detection",
+    "2010",
+    "IEEE Symposium on Security and Privacy",
+    "https://ieeexplore.ieee.org/document/5504793",
+    "Peer-reviewed conference paper",
+    "Explains deployment barriers and limits of closed-world ML evaluation."
+  ],
+  [
+    "arp2022",
+    "D. Arp, E. Quiring, F. Pendlebury, A. Warnecke, F. Pierazzi, C. Wressnegger, L. Cavallaro, and K. Rieck",
+    "Dos and Don'ts of Machine Learning in Computer Security",
+    "2022",
+    "USENIX Security",
+    "https://www.usenix.org/conference/usenixsecurity22/presentation/arp",
+    "Peer-reviewed conference paper",
+    "Guides leakage prevention and realistic security validation."
+  ],
+  [
+    "suricataCLI",
+    "Open Information Security Foundation (OISF)",
+    "7. Command Line Options",
+    "n.d.",
+    "Suricata 8.0.2 documentation",
+    "https://docs.suricata.io/en/suricata-8.0.2/command-line-options.html",
+    "Official documentation",
+    "Defines offline PCAP mode and exclusive rule loading."
+  ],
+  [
+    "suricataEVE",
+    "OISF",
+    "15.1.1. Eve JSON Output",
+    "n.d.",
+    "Suricata 8.0.2 documentation",
+    "https://docs.suricata.io/en/suricata-8.0.2/output/eve/eve-json-output.html",
+    "Official documentation",
+    "Describes structured alerts and output semantics."
+  ],
+  [
+    "suricataRules",
+    "OISF",
+    "9.1. Rule Management with Suricata-Update",
+    "n.d.",
+    "Suricata 8.0.2 documentation",
+    "https://docs.suricata.io/en/suricata-8.0.2/rule-management/suricata-update.html",
+    "Official documentation",
+    "Explains rule provenance and updates."
+  ],
+  [
+    "sharafaldin2018",
+    "I. Sharafaldin, A. H. Lashkari, and A. A. Ghorbani",
+    "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization",
+    "2018",
+    "ICISSP, pp. 108-116",
+    "https://doi.org/10.5220/0006639801080116",
+    "Conference paper",
+    "Original design and feature methodology for CICIDS2017."
+  ],
+  [
+    "cic2017",
+    "Canadian Institute for Cybersecurity",
+    "Intrusion detection evaluation dataset (CIC-IDS2017)",
+    "2017",
+    "University of New Brunswick",
+    "https://www.unb.ca/cic/datasets/ids-2017.html",
+    "Official dataset documentation",
+    "Capture coverage, files, labels and citation terms."
+  ],
+  [
+    "cic2018",
+    "Communications Security Establishment and Canadian Institute for Cybersecurity",
+    "CSE-CIC-IDS2018 on AWS",
+    "2018",
+    "University of New Brunswick",
+    "https://www.unb.ca/cic/datasets/ids-2018.html",
+    "Official dataset documentation",
+    "Larger dataset, data access and redistribution terms."
+  ],
+  [
+    "moustafa2015",
+    "N. Moustafa and J. Slay",
+    "UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)",
+    "2015",
+    "IEEE MilCIS, pp. 1-6",
+    "https://doi.org/10.1109/MilCIS.2015.7348942",
+    "Peer-reviewed conference paper",
+    "Original UNSW dataset and feature construction."
+  ],
+  [
+    "engelen2021",
+    "G. Engelen, V. Rimmer, and W. Joosen",
+    "Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study",
+    "2021",
+    "IEEE Security and Privacy Workshops, pp. 7-12",
+    "https://doi.org/10.1109/SPW53761.2021.00009",
+    "Peer-reviewed workshop paper",
+    "Documents construction and labeling errors; motivates corrected data."
+  ],
+  [
+    "liu2022",
+    "L. Liu, G. Engelen, T. Lynar, D. Essam, and W. Joosen",
+    "Error Prevalence in NIDS datasets: A Case Study on CIC-IDS-2017 and CSE-CIC-IDS-2018",
+    "2022",
+    "IEEE CNS, pp. 254-262",
+    "https://doi.org/10.1109/CNS56114.2022.9947235",
+    "Peer-reviewed conference paper",
+    "Documents errors across both CIC datasets."
+  ],
+  [
+    "linear",
+    "scikit-learn developers",
+    "1.1. Linear Models",
+    "n.d.",
+    "scikit-learn documentation",
+    "https://scikit-learn.org/stable/modules/linear_model.html",
+    "Official documentation",
+    "Logistic regression and regularization."
+  ],
+  [
+    "tree",
+    "scikit-learn developers",
+    "1.10. Decision Trees",
+    "n.d.",
+    "scikit-learn documentation",
+    "https://scikit-learn.org/stable/modules/tree.html",
+    "Official documentation",
+    "Decision-tree learning and model constraints."
+  ],
+  [
+    "breiman2001",
+    "L. Breiman",
+    "Random Forests",
+    "2001",
+    "Machine Learning, 45, pp. 5-32",
+    "https://doi.org/10.1023/A:1010933404324",
+    "Peer-reviewed journal article",
+    "Ensemble architecture and generalization."
+  ],
+  [
+    "chen2016",
+    "T. Chen and C. Guestrin",
+    "XGBoost: A Scalable Tree Boosting System",
+    "2016",
+    "ACM KDD",
+    "https://doi.org/10.1145/2939672.2939785",
+    "Peer-reviewed conference paper",
+    "Gradient boosting and computational design."
+  ],
+  [
+    "liu2008",
+    "F. T. Liu, K. M. Ting, and Z.-H. Zhou",
+    "Isolation Forest",
+    "2008",
+    "IEEE ICDM",
+    "https://doi.org/10.1109/ICDM.2008.17",
+    "Peer-reviewed conference paper",
+    "Isolation-based anomaly scoring."
+  ],
+  [
+    "pedregosa2011",
+    "F. Pedregosa, G. Varoquaux, A. Gramfort, V. Michel, B. Thirion, O. Grisel, M. Blondel, P. Prettenhofer, R. Weiss, V. Dubourg, J. Vanderplas, A. Passos, D. Cournapeau, M. Brucher, M. Perrot, and E. Duchesnay",
+    "Scikit-learn: Machine Learning in Python",
+    "2011",
+    "JMLR, 12, pp. 2825-2830",
+    "https://www.jmlr.org/papers/v12/pedregosa11a.html",
+    "Peer-reviewed journal article",
+    "Implementation and software framework."
+  ],
+  [
+    "fawcett2006",
+    "T. Fawcett",
+    "An introduction to ROC analysis",
+    "2006",
+    "Pattern Recognition Letters",
+    "https://doi.org/10.1016/j.patrec.2005.10.010",
+    "Peer-reviewed journal article",
+    "Score ranking and ROC interpretation."
+  ],
+  [
+    "saito2015",
+    "T. Saito and M. Rehmsmeier",
+    "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+    "2015",
+    "PLOS ONE",
+    "https://doi.org/10.1371/journal.pone.0118432",
+    "Peer-reviewed journal article",
+    "Why precision-recall is important under imbalance."
+  ],
+  [
+    "davis2006",
+    "J. Davis and M. Goadrich",
+    "The Relationship Between Precision-Recall and ROC Curves",
+    "2006",
+    "ACM ICML, pp. 233-240",
+    "https://doi.org/10.1145/1143844.1143874",
+    "Peer-reviewed conference paper",
+    "Relationship of PR and ROC spaces."
+  ],
+  [
+    "metrics",
+    "scikit-learn developers",
+    "3.4. Metrics and scoring: quantifying the quality of predictions",
+    "n.d.",
+    "scikit-learn documentation",
+    "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "Official documentation",
+    "Metric definitions and software conventions."
+  ],
+  [
+    "rfc9411",
+    "B. Balarajah, C. Rossenhoevel, and B. Monkman",
+    "Benchmarking Methodology for Network Security Device Performance",
+    "2023",
+    "RFC 9411 (informational)",
+    "https://www.rfc-editor.org/info/rfc9411/",
+    "Official IETF informational RFC",
+    "Controlled benchmarking principles; explicitly excludes ML/behavioral systems from its scope."
+  ],
+  [
+    "psutil",
+    "psutil developers",
+    "psutil documentation",
+    "n.d.",
+    "psutil documentation",
+    "https://psutil.readthedocs.io/stable/",
+    "Official documentation",
+    "Process resident memory and system information."
+  ],
+  [
+    "time",
+    "Python Software Foundation",
+    "time - Time access and conversions",
+    "n.d.",
+    "Python documentation",
+    "https://docs.python.org/3/library/time.html",
+    "Official documentation",
+    "Monotonic wall-clock and process CPU timing."
+  ],
+  [
+    "comidds17",
+    "Fraunhofer FKIE COMIDDS",
+    "CIC-IDS2017",
+    "n.d.",
+    "Collection of Modern Intrusion Detection Datasets",
+    "https://fkie-cad.github.io/COMIDDS/content/datasets/cic_ids2017/",
+    "Research institute dataset catalog",
+    "Capture footprint and data representation."
+  ],
+  [
+    "comidds18",
+    "Fraunhofer FKIE COMIDDS",
+    "CSE-CIC-IDS2018",
+    "n.d.",
+    "Collection of Modern Intrusion Detection Datasets",
+    "https://fkie-cad.github.io/COMIDDS/content/datasets/cse_cic_ids2018/",
+    "Research institute dataset catalog",
+    "Full dataset size and file organization."
+  ],
+  [
+    "comiddsunsw",
+    "Fraunhofer FKIE COMIDDS",
+    "UNSW-NB15",
+    "n.d.",
+    "Collection of Modern Intrusion Detection Datasets",
+    "https://fkie-cad.github.io/COMIDDS/content/datasets/unsw_nb15/",
+    "Research institute dataset catalog",
+    "Original record count and PCAP size."
+  ],
+  [
+    "aws",
+    "AWS Open Data Registry",
+    "A Realistic Cyber Defense Dataset (CSE-CIC-IDS2018)",
+    "n.d.",
+    "AWS Open Data Registry",
+    "https://registry.opendata.aws/cse-cic-ids2018/",
+    "Official data registry",
+    "Public AWS access and required attribution."
+  ],
+  [
+    "tuning",
+    "OISF",
+    "Tuning Considerations",
+    "n.d.",
+    "Suricata user guide source",
+    "https://github.com/OISF/suricata/blob/main/doc/userguide/performance/tuning-considerations.rst",
+    "Official documentation",
+    "Rule grouping, thread configuration and performance implications."
+  ],
+  [
+    "axelsson",
+    "S. Axelsson",
+    "The Base-Rate Fallacy and its Implications for the Difficulty of Intrusion Detection",
+    "2000",
+    "ACM Transactions on Information and System Security",
+    "https://www.cerias.purdue.edu/apps/reports_and_papers/view/2815/",
+    "Peer-reviewed journal article; institutional record also describes earlier work",
+    "Alert prevalence and false alarm burden."
+  ],
+  [
+    "corrected",
+    "G. Engelen, V. Rimmer, and W. Joosen",
+    "Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study | Tools & Datasets",
+    "n.d.",
+    "KU Leuven research project",
+    "https://intrusion-detection.distrinet-research.be/WTMC2021/tools_datasets.html",
+    "Author-maintained dataset documentation",
+    "Corrected variants and version-specific counts."
+  ]
+]

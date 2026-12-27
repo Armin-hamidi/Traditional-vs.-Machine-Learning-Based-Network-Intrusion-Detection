@@ -1,0 +1,11 @@
+split,category,count
+test,bulk,173
+test,marked,206
+test,normal,1284
+test,novel,136
+train,bulk,561
+train,marked,730
+train,normal,4101
+validation,bulk,175
+validation,marked,265
+validation,normal,1358

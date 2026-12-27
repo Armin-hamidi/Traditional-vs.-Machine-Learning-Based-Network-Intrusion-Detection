@@ -1,0 +1,17 @@
+{
+  "fixture": true,
+  "holdout": "novel",
+  "features": [
+    "payload_length",
+    "entropy",
+    "digit_fraction",
+    "space_fraction",
+    "unique_fraction",
+    "uppercase_fraction"
+  ],
+  "repeats": 3,
+  "seed": 42,
+  "train": 5392,
+  "validation": 1798,
+  "test": 1799
+}

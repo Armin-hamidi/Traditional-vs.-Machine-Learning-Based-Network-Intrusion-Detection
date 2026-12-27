@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Review and add your actual author details before release. This is a controlled method study."
+title: "Beyond Signatures: A Comparative Evaluation of Traditional and Machine Learning-Based Network Intrusion Detection Systems"
+type: software
+authors:
+  - name: "Independent research project (author attribution pending)"
+version: "0.1.0"
+keywords:
+  - network intrusion detection
+  - machine learning
+  - reproducibility

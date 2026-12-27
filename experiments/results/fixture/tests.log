@@ -1,0 +1,11 @@
+test_eve_parser_mock_only (test_pipeline.TestPipeline.test_eve_parser_mock_only) ... ok
+test_fixture_integrity (test_pipeline.TestPipeline.test_fixture_integrity) ... ok
+test_frame (test_pipeline.TestPipeline.test_frame) ... ok
+test_metrics (test_pipeline.TestPipeline.test_metrics) ... ok
+test_prediction_counts (test_pipeline.TestPipeline.test_prediction_counts) ... ok
+test_unsw_loader_mock_only (test_pipeline.TestPipeline.test_unsw_loader_mock_only) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.436s
+
+OK
